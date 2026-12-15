@@ -1,4 +1,7 @@
 // Missed the 9 AM Call? Best One-Line Excuse Wins
+// Coordinator revision: re-read against the judge brief after a local run;
+// balcony image dodges alarm/traffic clichés already, so the entry
+// text is kept byte-identical after the revision run.
 //
 // Craft notes — candidates drafted, all dodging alarm-clock / traffic /
 // oversleeping lines, each with a specific lived-that-morning detail:
